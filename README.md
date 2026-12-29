@@ -8,6 +8,7 @@
 | --- | --- |
 | 谁建单、如何拆分跨仓任务、怎样交接、谁关单？ | [协作流程](multica.md) |
 | 如何并行检出仓库、加载本机资产、处理凭据？ | [开工自检](multica.md#agent-开工自检清单拉仓与环境配置) |
+| 如何登记、筛选和交接封存轨迹？ | [Hugging Face 轨迹入库与交接](huggingface.md) |
 | 系统应保证什么、如何证明行为正确？ | design 的[技术验收清单](https://github.com/pvz-agent-lab/design/blob/main/acceptance.md)和各组件设计 |
 | 先实现什么、这次任务做到哪一步？ | [实施顺序](https://github.com/pvz-agent-lab/design/blob/main/priority.md)记录技术依赖，进度和本次证据放在对应 Multica 工单 |
 
